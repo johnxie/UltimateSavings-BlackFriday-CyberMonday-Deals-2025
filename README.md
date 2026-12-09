@@ -694,10 +694,10 @@ Feel free to add your app's deal below in the relevant section. Please follow th
 - 🔗 Publish apps and use your own domain on a paid plan
 - 👥 Multiple project views for tasks, docs, and teams
 
-**Deal:** 💰 **30% OFF** the first invoice on yearly plans for new subscribers
+**Deal:** 💰 **30% OFF** the first year of a yearly plan for new subscribers
 **Coupon Code:** CYBER
 **Link:** https://www.taskade.com/pricing
-**Valid:** Through December 31, 2026 (Max monthly qualifies; Monthly Starter, Pro, and Business excluded)
+**Valid:** Through December 31, 2026
 
 ---
 
